@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.laremdia.app",
+      "sha256_cert_fingerprints": ["78:90:15:5B:0A:13:34:CC:E0:D0:B0:AF:67:A1:2F:75:EA:5C:AE:E0:F5:E0:00:1D:42:7F:12:EC:30:F3:CE:5B"]
+    }
+  }
+]
